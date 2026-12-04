@@ -26,3 +26,23 @@ The benchmark data are available on Hugging Face:
 - 🚧 Evaluation and benchmark-construction code — coming soon
 
 More code and documentation will be released soon.
+
+## License
+
+This dataset is licensed under the [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) license](https://creativecommons.org/licenses/by-nc/4.0/).
+
+## Citation
+
+If you use this dataset, please cite:
+
+```bibtex
+@inproceedings{qing-etal-2026-utilmem,
+  title = "{UTILMEM}: Benchmarking Evidence Utilization in Long-Term Conversational Memory",
+  author = "Qing, Peijun and Shi, Fobo and Vosoughi, Soroush",
+  booktitle = "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+  year = "2026",
+  pages = "37249--37272",
+  doi = "10.18653/2026.emnlp-main.1639",
+  url = "https://aclanthology.org/2026.emnlp-main.1639/"
+}
+```
